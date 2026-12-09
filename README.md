@@ -53,3 +53,4 @@ mods.tsv                            模组清单（名称 / 版本 / 项目地�
 - EvergreenHUD、ReplayMod 的文字硬编码在代码中，无语言文件，资源包无法汉化。
 - 枚举值（`1.7`、`Auto` 等）保留原文。
 - 布吉岛等仅允许网易官方启动器的服务器会把此类客户端判定为第三方客户端并封禁，勿在其上使用。
+- **Sodium 必须锁在 `0.8.15-beta.2+mc1.21.11`**。Reese's Sodium Options 与 Sodium Extra 都写了 `=0.8.15-beta.2`，装 0.8.15 正式版会直接报 Incompatible mods 并中断启动；等这两个模组跟进正式版后再一起升级。
